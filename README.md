@@ -34,7 +34,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="35" alt="👋" /> About Me
 
-<img align="right" width="340" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/85cb9521-97c0-4a65-9358-7db8099fac7f" alt="Coding animation" />
+<img align="right" width="360" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding animation" />
 
 - 💼 Full-time Product Developer at **Rasta Novin** — delivering scalable, AI-integrated software
 - 🌐 Open to selective **freelance** projects where quality and vision align
